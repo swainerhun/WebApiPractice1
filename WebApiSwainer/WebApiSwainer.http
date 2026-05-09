@@ -1,0 +1,6 @@
+@WebApiSwainer_HostAddress = http://localhost:5292
+
+GET {{WebApiSwainer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
